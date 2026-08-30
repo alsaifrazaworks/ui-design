@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  border-sizing: border-box;
+}
+
+body {
+  font-family: Poppins;
+  color: white;
+}
+
+a {
+ text-decoration: none;
+ color: inherit;
+}
+
+.hero {
+   height: 100vh;
+   padding: 30px 50px 50px;
+
+   background-image: url(bg-Photoroom.png);
+   background-size: cover;
+   background-position: center;
+  
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+}
+
+.logo {
+   font-size: 32px;
+   color: #0C2B4E;
+}
+
+.nav-link {
+   display: flex;
+   gap: 34px;
+   
+   font-size: 14px;
+   font-weight: semi-bold;
+   justify-content: center;
+   
+   margin: -29px;
+}
+
+.f,
+.r,
+.s,
+.a {
+   color: white;
+   transition: 0.3s;
+}
+
+.f:hover,
+.r:hover,
+.s:hover,
+.a:hover {
+   color: #0C2B4E;
+   transform: translateY(-5px);
+}
+
+.nav-right {
+   display: flex;
+   gap: 34px;
+  
+   font-size: 16px;
+   font-weight: semi-bold;
+   justify-content: right;
+
+   margin-top: -19px; 
+}
+
+.Register,
+.Signin {
+   color: white;
+   transition: 0.3s;
+}
+.Register:hover,
+.Signin:hover {
+   color: #0C2B4E;
+   transform: translateY(-5px);
+}
+
+.hero-content {
+   positionl: relative;
+   z-index: 2;
+
+   margin-top: 50px;
+}
+
+.hero-content h1 {
+   color: #0C2B4E;
+   font-size: 60px;
+   
+   line-height: 1.15;
+   max-width: 700px;
+   margin-bottom: 28px;
+}
+
+.hero-content p {
+   max-width: 600px;
+   margin-bottom: 28px;
+   font-weight: 600;
+}
+
+button {
+   border: none;
+   padding: 15px 30px;
+   font-size: 22px;
+   font-weight: bold;
+   border-radius: 50px;
+   background-color: white;
+   cursor: pointer;
+
+   transition: 0.3s;
+}
+
+.arrow {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #0C2B4E;
+  color: white;
+  transform: translateY(-5px);
+}
+
+.stats {
+   postion: relative;
+   z-index: 2;
+
+   display: grid;
+  
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+
+   gap: 22px;
+  
+   margin-bottom: 70px;
+
+}
+
+.stat {
+   display: flex;
+   align-items: center;
+
+   gap: 28px;
+
+   border: 1px solid  #0C2B4E;
+   border-radius: 20px;
+
+   padding: 20px 30px;
+
+   background: rgba(15, 13, 10, 0.35);
+
+}
+
+.stat-icon {
+   width: 44px;
+   height: 44px;
+   
+   border-radius: 50%;
+   
+   display: flex;
+   align-items: center;
+   justify-content: center; 
+
+   background: rgba(0, 0, 0, 0.35);
+   
+   color: white;
+}
+
+.stat-num {
+   font-size: 24px;
+   font-weight: bold;
+  
+   color: #F4F4F4;
+
+   line-height: 1.1;
+}
+
+.stat-label {
+   font-size: 18px;
+   font-weight: 600;
+}
+
+.stat-desc {
+   font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
